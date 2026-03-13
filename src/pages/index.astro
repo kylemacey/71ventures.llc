@@ -6,7 +6,7 @@
     <title>71 Ventures | Rochester Rental Housing</title>
     <meta
       name="description"
-      content="71 Ventures is a Rochester, New York rental housing business focused on responsible landlording, responsive communication, and tenant-first service."
+      content="71 Ventures is a Rochester, New York rental housing business centered on responsible landlording, strong tenant relationships, and care for local neighborhoods."
     />
     <style is:global>
       :root {
@@ -72,17 +72,17 @@
       }
 
       .tagline {
-        margin: 0.75rem 0 0;
-        max-width: 50rem;
+        margin: 0.6rem 0 0;
+        max-width: 42rem;
         color: var(--muted);
-        font-size: clamp(1rem, 1.8vw, 1.35rem);
-        line-height: 1.5;
+        font-size: clamp(1rem, 1.6vw, 1.2rem);
+        line-height: 1.55;
       }
 
       .content {
         display: grid;
         gap: 2rem;
-        padding-top: 2.25rem;
+        padding-top: 1.5rem;
       }
 
       .copy-block,
@@ -93,7 +93,7 @@
       .copy-block {
         display: grid;
         align-content: start;
-        gap: 1rem;
+        gap: 0.9rem;
       }
 
       .section-label {
@@ -107,48 +107,45 @@
 
       .copy-title {
         margin: 0;
-        font-size: clamp(2rem, 4vw, 3.25rem);
-        line-height: 1;
+        font-size: clamp(2rem, 4vw, 3.1rem);
+        line-height: 1.02;
         letter-spacing: -0.05em;
       }
 
       .copy-block p {
         margin: 0;
-        max-width: 32rem;
+        max-width: 30rem;
         color: var(--muted);
-        font-size: 1.02rem;
-        line-height: 1.75;
+        font-size: 1rem;
+        line-height: 1.7;
       }
 
-      .points {
+      .principles {
         display: grid;
-        gap: 0.8rem;
-        margin-top: 0.25rem;
-      }
-
-      .point {
-        display: inline-flex;
-        align-items: center;
         gap: 0.75rem;
-        color: var(--text);
-        font-size: 0.98rem;
-        font-weight: 500;
+        margin-top: 0.35rem;
       }
 
-      .point::before {
-        content: "";
-        width: 0.55rem;
-        height: 0.55rem;
-        border-radius: 999px;
-        background: var(--accent);
-        flex: 0 0 auto;
+      .principle {
+        display: flex;
+        align-items: center;
+        min-height: 3.6rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-md);
+        background: rgba(255, 253, 249, 0.78);
+        color: var(--text);
+        font-size: 0.96rem;
+        font-weight: 600;
+        line-height: 1.35;
+        box-shadow: 0 1px 0 rgba(255, 255, 255, 0.65) inset;
       }
 
       .actions {
         display: flex;
         flex-wrap: wrap;
         gap: 0.85rem;
-        padding-top: 0.5rem;
+        padding-top: 0.35rem;
       }
 
       .button,
@@ -176,6 +173,7 @@
       .button-secondary {
         border: 1px solid var(--line);
         background: rgba(255, 253, 249, 0.8);
+        color: var(--muted);
       }
 
       .button:hover,
@@ -195,7 +193,7 @@
       }
 
       .image-card img {
-        aspect-ratio: 1.08 / 1;
+        aspect-ratio: 1 / 0.92;
         object-fit: cover;
       }
 
@@ -211,6 +209,17 @@
         padding-top: 2rem;
         color: var(--muted);
         font-size: 0.94rem;
+        line-height: 1.6;
+      }
+
+      .footer::before {
+        content: "";
+        display: block;
+        width: 100%;
+        max-width: 8rem;
+        height: 1px;
+        margin-bottom: 0.9rem;
+        background: var(--line);
       }
 
       @media (min-width: 900px) {
@@ -228,29 +237,29 @@
         <section class="hero">
           <h1 class="wordmark">71 Ventures</h1>
           <p class="tagline">
-            Creating sustainable community through responsible landlording in Rochester,
-            New York.
+            Rochester rental housing with a people-first, community-minded approach.
           </p>
         </section>
 
         <section class="content">
           <div class="copy-block">
             <p class="section-label">About</p>
-            <h2 class="copy-title">Tenant-first rental housing with a local approach.</h2>
+            <h2 class="copy-title">Thoughtful landlording rooted in Rochester.</h2>
             <p>
-              71 Ventures is a small Rochester landlord focused on clear communication,
-              well-kept homes, and fast response times.
+              71 Ventures is a small Rochester landlord focused on healthy tenant
+              relationships, professional communication, and homes that contribute to
+              strong neighborhoods.
             </p>
 
-            <div class="points" aria-label="Business values">
-              <div class="point">Tenant-first communication</div>
-              <div class="point">Fast maintenance follow-through</div>
-              <div class="point">Local, community-oriented management</div>
+            <div class="principles" aria-label="Business values">
+              <div class="principle">People over profit</div>
+              <div class="principle">Professional tenant-landlord relationships</div>
+              <div class="principle">Care for Rochester neighborhoods</div>
             </div>
 
             <div class="actions">
               <a class="button" href="mailto:kyle@71ventures.llc">Email</a>
-              <a class="button-secondary" href="tel:+15852090201">Call</a>
+              <a class="button-secondary" href="tel:+15852090201">Call or Text</a>
             </div>
           </div>
 
@@ -262,7 +271,10 @@
           </div>
         </section>
 
-        <div class="footer">71 Ventures LLC · Rochester, New York</div>
+        <div class="footer">
+          <div>71 Ventures LLC</div>
+          <div>Rochester, New York</div>
+        </div>
       </main>
     </div>
   </body>
