@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>71 Ventures | Rochester Rental Housing</title>
+    <meta
+      name="description"
+      content="71 Ventures is a Rochester, New York rental housing business focused on responsible landlording, responsive communication, and tenant-first service."
+    />
+    <style is:global>
+      :root {
+        --bg: #f6f3ed;
+        --surface: #fffdf9;
+        --text: #16212b;
+        --muted: #687680;
+        --line: #d8d0c4;
+        --accent: #204d68;
+        --max: 1120px;
+        --radius-lg: 26px;
+        --radius-md: 20px;
+        --radius-pill: 999px;
+        --shadow: 0 20px 40px rgba(22, 33, 43, 0.07);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          -apple-system,
+          BlinkMacSystemFont,
+          "SF Pro Text",
+          "SF Pro Display",
+          Helvetica,
+          Arial,
+          sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+      }
+
+      .container {
+        width: min(calc(100% - 2rem), var(--max));
+        margin: 0 auto;
+      }
+
+      .page {
+        padding: 1.75rem 0 3rem;
+      }
+
+      .hero {
+        padding-top: 0.5rem;
+      }
+
+      .wordmark {
+        margin: 0;
+        font-size: clamp(4rem, 12vw, 8.5rem);
+        line-height: 0.9;
+        font-weight: 300;
+        letter-spacing: -0.08em;
+      }
+
+      .tagline {
+        margin: 0.75rem 0 0;
+        max-width: 50rem;
+        color: var(--muted);
+        font-size: clamp(1rem, 1.8vw, 1.35rem);
+        line-height: 1.5;
+      }
+
+      .content {
+        display: grid;
+        gap: 2rem;
+        padding-top: 2.25rem;
+      }
+
+      .copy-block,
+      .image-card {
+        min-width: 0;
+      }
+
+      .copy-block {
+        display: grid;
+        align-content: start;
+        gap: 1rem;
+      }
+
+      .section-label {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .copy-title {
+        margin: 0;
+        font-size: clamp(2rem, 4vw, 3.25rem);
+        line-height: 1;
+        letter-spacing: -0.05em;
+      }
+
+      .copy-block p {
+        margin: 0;
+        max-width: 32rem;
+        color: var(--muted);
+        font-size: 1.02rem;
+        line-height: 1.75;
+      }
+
+      .points {
+        display: grid;
+        gap: 0.8rem;
+        margin-top: 0.25rem;
+      }
+
+      .point {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--text);
+        font-size: 0.98rem;
+        font-weight: 500;
+      }
+
+      .point::before {
+        content: "";
+        width: 0.55rem;
+        height: 0.55rem;
+        border-radius: 999px;
+        background: var(--accent);
+        flex: 0 0 auto;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.85rem;
+        padding-top: 0.5rem;
+      }
+
+      .button,
+      .button-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3.15rem;
+        padding: 0.85rem 1.2rem;
+        border-radius: var(--radius-pill);
+        text-decoration: none;
+        font-size: 0.98rem;
+        font-weight: 700;
+        transition:
+          transform 180ms ease,
+          background-color 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .button {
+        background: var(--text);
+        color: #fff;
+      }
+
+      .button-secondary {
+        border: 1px solid var(--line);
+        background: rgba(255, 253, 249, 0.8);
+      }
+
+      .button:hover,
+      .button-secondary:hover,
+      .button:focus-visible,
+      .button-secondary:focus-visible {
+        transform: translateY(-1px);
+      }
+
+      .image-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius-lg);
+        background: var(--surface);
+        border: 1px solid rgba(32, 77, 104, 0.12);
+        box-shadow: var(--shadow);
+      }
+
+      .image-card img {
+        aspect-ratio: 1.08 / 1;
+        object-fit: cover;
+      }
+
+      .image-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, transparent 0%, rgba(246, 243, 237, 0.34) 100%);
+        pointer-events: none;
+      }
+
+      .footer {
+        padding-top: 2rem;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      @media (min-width: 900px) {
+        .content {
+          grid-template-columns: minmax(0, 0.92fr) minmax(20rem, 0.88fr);
+          align-items: start;
+          gap: 3rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <main class="container">
+        <section class="hero">
+          <h1 class="wordmark">71 Ventures</h1>
+          <p class="tagline">
+            Creating sustainable community through responsible landlording in Rochester,
+            New York.
+          </p>
+        </section>
+
+        <section class="content">
+          <div class="copy-block">
+            <p class="section-label">About</p>
+            <h2 class="copy-title">Tenant-first rental housing with a local approach.</h2>
+            <p>
+              71 Ventures is a small Rochester landlord focused on clear communication,
+              well-kept homes, and fast response times.
+            </p>
+
+            <div class="points" aria-label="Business values">
+              <div class="point">Tenant-first communication</div>
+              <div class="point">Fast maintenance follow-through</div>
+              <div class="point">Local, community-oriented management</div>
+            </div>
+
+            <div class="actions">
+              <a class="button" href="mailto:kyle@71ventures.llc">Email</a>
+              <a class="button-secondary" href="tel:+15852090201">Call</a>
+            </div>
+          </div>
+
+          <div class="image-card">
+            <img
+              src="/IMG_6554-EDIT.jpg"
+              alt="Rochester photo"
+            />
+          </div>
+        </section>
+
+        <div class="footer">71 Ventures LLC · Rochester, New York</div>
+      </main>
+    </div>
+  </body>
+</html>
